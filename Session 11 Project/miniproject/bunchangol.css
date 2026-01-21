@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main-header {
+    width: 100%;
+    height: 96.31px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 35.2px;
+    font-weight: 400;
+    line-height: 56.32px;
+    color: #E76F51;
+    text-decoration: none;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17.6px;
+    font-weight: 500;
+    line-height: 28.16px;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: #E76F51;
+}
+
+.btn-booking {
+    display: inline-block;
+    width: 164.5px;
+    height: 49.59px;
+    background-color: #E76F51;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25.6px;
+    text-align: center;
+}
+
+.hero-section {
+    width: 100%;
+    max-width: 1920px;
+    height: 960px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url(./361bd1d27b5653a70677cfbf87b482bf1029e145.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    width: 621.89px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 102.4px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.hero-content p {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 22.4px;
+    font-weight: 400;
+    line-height: 35.84px;
+    color: #FFFFFF;
+    margin-bottom: 25px;
+    max-width: 595.23px;
+}
+
+.btn-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 252.56px;
+    height: 63.27px;
+    background-color: #E76F51;
+    border-radius: 50px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 20.8px;
+    font-weight: 600;
+    line-height: 33.28px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.featured-dishes {
+    background-color: #FFF9F3;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 76.8px;
+    color: #E76F51;
+    margin-bottom: 50px;
+}
+
+.dish-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.dish-card {
+    background-color: #FFFFFF;
+    width: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.dish-card:hover {
+    transform: translateY(-10px);
+}
+
+.dish-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.dish-info {
+    padding: 25px;
+}
+
+.dish-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25.6px;
+    font-weight: 700;
+    line-height: 40.96px;
+    color: #3C2F2F;
+    margin-bottom: 10px;
+}
+
+.dish-info .price {
+    display: block;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 38.4px;
+    color: #E76F51;
+    margin-bottom: 15px;
+}
+
+.dish-info p {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25.6px;
+    color: #666666;
+}
+
+.menu-section {
+    background-color: #FFF9F3;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 76.8px;
+    color: #E76F51;
+    margin-bottom: 50px;
+}
+
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.menu-bottom {
+    margin-top: 0;
+}
+
+.menu-item {
+    background-color: #FFFFFF;
+    width: 320px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(231, 111, 81, 0.1);
+}
+
+.dish-name {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 17.6px;
+    font-weight: 600;
+    line-height: 28.16px;
+    color: #3C2F2F;
+}
+
+.dish-price {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25.6px;
+    color: #E76F51;
+}
+
+.main-footer {
+    background-color: #3D2B29;
+    color: #EEEEEE;
+    padding: 60px 0 20px 0;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.footer-column h3 {
+    font-family: 'Playfair Display', serif;
+    color: #E76F51;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 38.4px;
+}
+
+.footer-column p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25.6px;
+    color: #EEEEEE;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    font-size: 14.4px;
+    font-weight: 400;
+    line-height: 23.04px;
+    color: #EEEEEE;
+}
